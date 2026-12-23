@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shahzaib-javed-python-backend/shahzaib-javed-python-backend/main/shahzaib-banner.jpg" width="100%" alt="Shahzaib Javed Banner" />
+  <img src="https://githubusercontent.com" width="100%" alt="Shahzaib Javed Banner" />
 </div>
 
 # Hi, I'm Shahzaib Javed 👋
@@ -27,27 +27,27 @@ I build **AI agents & automation workflows** that remove repetitive manual work,
 ## 🛠️ Tech Stack
 
 ### Languages & Web
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://shields.io)
 ![TypeScript](https://shields.io)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SQL](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
 
 ### Backend, Frameworks & Databases
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://shields.io)
+![FastAPI](https://shields.io)
 ![Next.js](https://shields.io)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://shields.io)
+![MySQL](https://shields.io)
+![SQLite](https://shields.io)
 
 ### AI Automation, Scraping & DevOps
 ![n8n](https://shields.io)
 ![OpenAI](https://shields.io)
 ![Playwright](https://shields.io)
 ![Docker](https://shields.io)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
 
 ---
 
@@ -67,26 +67,26 @@ I build **AI agents & automation workflows** that remove repetitive manual work,
 
 | Certification / Course | Issuer | Verification |
 | :--- | :--- | :--- |
-| **CCNA (Cisco Certified Network Associate)** | Cisco | [Verify Badge](https://www.credly.com/earner/earned/badge/8ec641d1-79ba-417e-91cd-0604c540853a) |
-| **Python Essentials 1** | Cisco | [Verify Badge](https://www.credly.com/earner/earned/badge/7ec69dcc-725a-4f59-bd6a-b86f09bc63c0) |
-| **Computer Hardware Basics** | Cisco | [Verify Badge](https://www.credly.com/earner/earned/badge/b1d8b985-ba67-414d-b971-ba2483191057) |
-| **Introduction to Cybersecurity** | Cisco | [Verify Badge](https://www.credly.com/earner/earned/badge/9983763c-0aff-40f7-9a09-e3c8e342bdf2) |
-| **English for IT 1** | Cisco | [Verify Badge](https://www.credly.com/earner/earned/badge/fe594dd3-9fc8-4ea9-bbee-a9e058e92692) |
-| **Career Preparation Workshop** | Cisco | [Verify Badge](https://www.credly.com/earner/earned/badge/d50fda7a-aa60-4e70-b467-358e186dd929) |
+| **CCNA (Cisco Certified Network Associate)** | Cisco | [Verify Badge](https://credly.com) |
+| **Python Essentials 1** | Cisco | [Verify Badge](https://credly.com) |
+| **Computer Hardware Basics** | Cisco | [Verify Badge](https://credly.com) |
+| **Introduction to Cybersecurity** | Cisco | [Verify Badge](https://credly.com) |
+| **English for IT 1** | Cisco | [Verify Badge](https://credly.com) |
+| **Career Preparation Workshop** | Cisco | [Verify Badge](https://credly.com) |
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shahzaib-javed-python-backend&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahzaib-javed-python-backend&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+  <img src="https://vercel.app" height="180" alt="GitHub Stats" />
+  <img src="https://vercel.app" height="180" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shahzaib-javed-python-backend&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://herokuapp.com" alt="GitHub Streak" />
 </div>
 
 ---
@@ -94,7 +94,7 @@ I build **AI agents & automation workflows** that remove repetitive manual work,
 ## 🤝 Let's Connect
 
 - 🌐 **Website & Free SEO/AI Tools:** [shahzaibjaved.me](https://shahzaibjaved.me)
-- 💼 **LinkedIn:** [linkedin.com/in/shahzaib-javed-python-backend](https://www.linkedin.com/in/shahzaib-javed-python-backend/)
+- 💼 **LinkedIn:** [https://linkedin.com](https://linkedin.com)
 - ▶️ **YouTube:** [@moderntechInsights](https://youtube.com)
 - 📧 **Email:** [shahzaibjaveed900@gmail.com](mailto:shahzaibjaveed900@gmail.com)
 
