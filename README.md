@@ -6,55 +6,60 @@
 # Hi, I'm Shahzaib Javed 👋
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=480&lines=Python+Backend+Developer;Django+%26+FastAPI+Enthusiast;Building+Scalable+APIs;Database+Architecture+%26+Optimization" alt="Typing SVG" />
+  <img src="https://herokuapp.com" alt="Typing SVG" />
 </h3>
 
-I build secure, scalable, and maintainable backend systems with Python. My focus is designing clean APIs, reliable database architectures, and production-ready server-side applications.
+I build **AI agents & automation workflows** that remove repetitive manual work, **Python backends & Next.js web apps** that stay fast under real traffic, and **Local & Technical SEO systems** that help businesses rank in the Google Maps Top-3 pack. Based in **Faisalabad, Pakistan**, working with clients worldwide.
+
+🌐 **Portfolio & Services:** [shahzaibjaved.me](https://shahzaibjaved.me) · 📍 **Faisalabad, Pakistan**
 
 ---
 
 ## 🚀 About Me
 
-- 🔭 Currently focused on Python backend development and scalable API design
-- 🌱 Improving my skills in Django, FastAPI, database optimization, and backend security
-- 🧠 Interested in clean architecture, performance, and maintainable code
-- 💬 Feel free to reach out about Python, Django, FastAPI, REST APIs, or backend development
+- 🤖 **AI Automation & Agents:** Building production n8n, Make.com, and Zapier pipelines powered by OpenAI, Claude, and Gemini (including RAG assistants and WhatsApp AI agents).
+- ⚙️ **Python Backend Engineering:** Designing secure, scalable REST APIs and full-stack web apps with Django, DRF, FastAPI, PostgreSQL, and Next.js.
+- 📍 **Local & Technical SEO:** Running technical audits, JSON-LD entity graphs, and Geo-Grid rank tracking for local businesses across Faisalabad, Lahore, and Islamabad.
+- 🎓 **1-on-1 Mentorship:** Coaching students and freelancers on practical Python backend, n8n AI automation, and technical SEO at [shahzaibjaved.me/mentorship](https://shahzaibjaved.me).
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Languages & Web
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://shields.io)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Backend & Databases
+### Backend, Frameworks & Databases
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Next.js](https://shields.io)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-### Tools & Practices
+### AI Automation, Scraping & DevOps
+![n8n](https://shields.io)
+![OpenAI](https://shields.io)
+![Playwright](https://shields.io)
+![Docker](https://shields.io)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-- RESTful API design
-- Authentication and backend security
-- Database design and query optimization
-- API testing and documentation
-- Performance optimization
-- Git and GitHub workflows
 
 ---
 
-## 📌 Featured Work
+## 📌 Featured Products & Engineering Work
 
-Check out my repositories for backend projects, REST APIs, database-driven applications, and experiments with Django and FastAPI.
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| **[shahzaibjaved.me](https://shahzaibjaved.me)** | Next.js · Django DRF · PostgreSQL | Full-stack personal platform with free AI ROI & Local SEO readiness tools, connected JSON-LD graphs, and case studies. |
+| **[FESCO Bill Tracker](https://shahzaibjaved.me)** | Python · FastAPI · Playwright · ML | Electricity bill lookup across Pakistani DISCOs with `0.968` R² ML month-end bill forecasting. |
+| **[RankFlow Geo-Grid Tracker](https://shahzaibjaved.me)** | Python · FastAPI · MongoDB | 36-cell local Google Maps Top-3 grid rank tracker and automated PDF reporting system. |
+| **[MapRanker.tech](https://mapranker.tech)** | Web App · Local SEO · EN/AR | Interactive local geo-grid audit simulator and review-velocity tool for local businesses. |
+| **[PromptForges.tech](https://promptforges.tech)** | Next.js · TypeScript · OpenAI | Searchable AI prompt library and workflow templates for sales, content, and automation teams. |
 
 ---
 
@@ -88,11 +93,13 @@ Check out my repositories for backend projects, REST APIs, database-driven appli
 
 ## 🤝 Let's Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/shahzaib-javed-python-backend/)
-- 📧 [Email](mailto:networkengineerzobaib@gmail.com)
+- 🌐 **Website & Free SEO/AI Tools:** [shahzaibjaved.me](https://shahzaibjaved.me)
+- 💼 **LinkedIn:** [linkedin.com/in/shahzaib-javed-python-backend](https://www.linkedin.com/in/shahzaib-javed-python-backend/)
+- ▶️ **YouTube:** [@moderntechInsights](https://youtube.com)
+- 📧 **Email:** [shahzaibjaveed900@gmail.com](mailto:shahzaibjaveed900@gmail.com)
 
 ---
 
 <div align="center">
-  ⭐ If you find any of my projects useful, consider giving them a star!
+  ⭐ If you find any of my repositories or tools useful, consider giving them a star!
 </div>
