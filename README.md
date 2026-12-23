@@ -26,28 +26,29 @@ I build **AI agents & automation workflows** that remove repetitive manual work,
 
 ## 🛠️ Tech Stack
 
-### Languages & Web
+### Languages
 ![Python](https://shields.io)
-![TypeScript](https://shields.io)
 ![SQL](https://shields.io)
 ![HTML5](https://shields.io)
 ![CSS3](https://shields.io)
 
-### Backend, Frameworks & Databases
+### Backend & Databases
 ![Django](https://shields.io)
 ![FastAPI](https://shields.io)
-![Next.js](https://shields.io)
 ![PostgreSQL](https://shields.io)
 ![MySQL](https://shields.io)
 ![SQLite](https://shields.io)
 
-### AI Automation, Scraping & DevOps
-![n8n](https://shields.io)
-![OpenAI](https://shields.io)
-![Playwright](https://shields.io)
-![Docker](https://shields.io)
+### Tools & Practices
 ![Git](https://shields.io)
 ![GitHub](https://shields.io)
+![Postman](https://shields.io)
+![VS Code](https://shields.io)
+
+- AI workflow automation (`n8n`, `Make.com`, `Zapier`, `OpenAI`, `Claude`, `Gemini`, `RAG`)
+- Full-stack web engineering (`Next.js`, `TypeScript`, `Django REST Framework`, `FastAPI`, `Playwright`)
+- Technical & Local SEO (`Google Business Profile`, `JSON-LD Schema`, `Geo-Grid Rank Tracking`)
+- RESTful API design, authentication, rate limiting, and database query optimization
 
 ---
 
