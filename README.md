@@ -2,7 +2,7 @@
 
 I build **AI agents & automation workflows** that remove repetitive manual work, **Python backends & Next.js web apps** that stay fast under real traffic, and **Local & Technical SEO systems** that help businesses rank in the Google Maps Top-3 pack. Based in Faisalabad, Pakistan, working with clients worldwide.
 
-🌐 **Portfolio & Services:** [www.shahzaibjaved.me](https://www.shahzaibjaved.me) · 📍 **Faisalabad, Pakistan** · 💬 **WhatsApp:** [+92 304 9722748](https://wa.me)
+🌐 **Portfolio & Services:** [www.shahzaibjaved.me](https://www.shahzaibjaved.me/) · 📍 **Faisalabad, Pakistan** · 💬 **WhatsApp:** [+92 304 9722748](https://wa.me)
 
 ---
 
@@ -17,7 +17,7 @@ I build **AI agents & automation workflows** that remove repetitive manual work,
 
 ### 🛠️ Shipped Products & Live Tools
 
-- **[RankFlow Geo-Grid SEO Tracker](https://www.shahzaibjaved.me):** Local Google Maps visibility heat map and Top-3 share of voice analytics built with Python.
+- **[RankFlow Geo-Grid SEO Tracker](https://shahzaibjaved.me):** Local Google Maps visibility heat map and Top-3 share of voice analytics built with Python.
 - **[MapRanker.tech](https://mapranker.tech):** Local SEO SaaS platform helping businesses track map positions and find ranking gaps.
-- **[FESCO Bill Tracker](https://www.shahzaibjaved.me):** High-speed electricity bill lookup web app built with Django REST Framework and Playwright.
+- **[FESCO Bill Tracker](https://shahzaibjaved.me):** High-speed electricity bill lookup web app built with Django REST Framework and Playwright.
 - **[PromptForges.tech](https://promptforges.tech):** Production-ready AI prompt and n8n workflow template library.
